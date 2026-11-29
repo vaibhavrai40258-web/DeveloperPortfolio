@@ -1,0 +1,9 @@
+Name: Vaibhav Rai | Roll No: 2601730412 | Date: 2026-11-29 19:05:31
+CPU Model: Intel(R) Core(TM) 5 210H
+CPU Cores:                                  12
+Memory Total: 7.6Gi | Used: 522Mi
+Top 3 Processes by CPU:
+      1 systemd          0.5
+    276 unattended-upgr  0.1
+    169 networkd-dispat  0.1
+Report generated successfully.
