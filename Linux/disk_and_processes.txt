@@ -1,0 +1,41 @@
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         276G  111G  165G  41% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G   32K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.9G  544K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             276G  111G  165G  41% /mnt/c
+V:\             200G  140M  200G   1% /mnt/v
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           779M   12K  779M   1% /run/user/1000
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.1  24256 15380 ?        Ss   17:20   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  17:20   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   17:20   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  17:20   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          57  0.0  0.2  50680 16900 ?        S<s  17:20   0:00 /usr/lib/systemd/systemd-journald
+systemd+      92  0.0  0.1  22428 14492 ?        Ss   17:20   0:00 /usr/lib/systemd/systemd-resolved
+root         100  0.1  0.1  34836 12092 ?        Ss   17:20   0:00 /usr/lib/systemd/systemd-udevd
+root         203  0.0  0.0   2888  2008 ?        Ss   17:20   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         209  0.0  0.0   4472  3104 ?        Ss   17:20   0:00 /usr/sbin/cron -f -P
+message+     210  0.0  0.0   8824  5448 ?        Ss   17:20   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         221  0.0  0.3  44112 29852 ?        Ss   17:20   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         228  0.0  0.1  18564  9472 ?        Ss   17:20   0:00 /usr/lib/systemd/systemd-logind
+root         231  0.0  0.1 1792044 14572 ?       Ssl  17:20   0:00 /usr/libexec/wsl-pro-service
+syslog       259  0.0  0.0 220548  5920 ?        Ssl  17:20   0:00 /usr/sbin/rsyslogd -n -iNONE
+root         266  0.0  0.0   5492  2804 tty1     Ss+  17:20   0:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+root         283  0.0  0.4 123480 32720 ?        Ssl  17:20   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+_chrony      294  0.0  0.1  23864 11300 ?        S    17:20   0:00 /usr/sbin/chronyd -n -F 1 -x
+root         295  0.0  0.0  14868  2320 ?        Ss   17:20   0:00 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;
+www-data     296  0.0  0.0  16916  5196 ?        S    17:20   0:00 nginx: worker process
